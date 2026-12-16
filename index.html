@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SYNAPSIS: Learning through effort</title>
+<meta name="description" content="SYNAPSIS is a volunteer-run nonprofit that teaches math and science through real research, free for everyone, and is fiscally sponsored by HCB.">
+<meta property="og:title" content="SYNAPSIS: Learning through effort">
+<meta property="og:description" content="A volunteer-run nonprofit that teaches math and science through real research, free for everyone.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#e9e7e2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/webp" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400&family=Fraunces:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+/* Runs before first paint so a saved theme never flashes the wrong colours */
+try { var t = localStorage.getItem('synapsis-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><filter id="goo" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 24 -10"/></filter></defs></svg>
+<div id="slcrbg" aria-hidden="true"></div>
+<div class="bg" id="bg" aria-hidden="true">
+  <div class="lava"><div class="wx col c1"></div><div class="wx col c2"></div><div class="wx cap k1"></div><div class="wx cap k2"></div><div class="wx orb o1"></div><div class="wx orb o2"></div><div class="wx orb o3"></div><div class="wx orb o4"></div></div>
+  <div class="grid"></div>
+</div>
+
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top"><img src="assets/logo.webp" alt="" width="32" height="30"><span>SYNAPSIS</span></a>
+    <nav class="pages" id="pages" aria-label="Main">
+      <a href="#home">Home</a><a href="#slcr">SLCR</a><a href="#pathways">Pathways</a><a href="#who-we-are">Who We Are</a>
+    </nav>
+    <div class="tools">
+      <a class="btn" href="#support">Support us</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch between light and dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </div>
+  </header>
+
+  <!-- Home -->
+  <main id="top" data-view="home" tabindex="-1">
+    <div class="hero">
+      <p class="eyebrow">A fiscally sponsored nonprofit</p>
+      <h1>Learning through effort.</h1>
+      <a class="cue" href="#next" aria-label="Scroll down"><span class="cgoo"><span class="cpool"></span><span class="cbub"></span></span><span class="carrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></span></a>
+    </div>
+
+    <section id="next" class="quote center">
+      <blockquote>“Live as if you were to die tomorrow. Learn as if you were to live forever.”</blockquote>
+      <cite>Mahatma Gandhi</cite>
+    </section>
+
+    <div class="facts">
+      <div class="fact">Team of 12 volunteers</div>
+      <div class="fact">Free education for all</div>
+      <div class="fact">Research that keeps expanding</div>
+    </div>
+
+    <section id="about">
+      <div class="about">
+        <h2>Education and research, side by side.</h2>
+        <p>We strive to enable people to understand concepts rather than simply memorizing the facts related to them. For that reason, we created SLCR and Pathways: to enable curious minds to research while helping people understand topics on a deeper, more conceptual level.</p>
+      </div>
+    </section>
+
+    <section id="free" class="tight free center">
+      <div class="panel">
+        <h2>Did We Mention It’s Free?</h2>
+        <p class="free-sub">That’s right,</p>
+        <div class="free-num">100%<sup>*</sup></div>
+        <p class="fine">*Always. No catches.</p>
+      </div>
+    </section>
+
+    <section id="sponsor-support" class="tight">
+      <div class="duo">
+        <div class="panel" id="sponsor">
+          <h2>Fiscally sponsored by HCB.</h2>
+          <p>SYNAPSIS operates as a nonprofit through a fiscal sponsorship with HCB, which supports the financial and administrative side of our work so we can focus on education and research.</p>
+        </div>
+        <div class="panel" id="support">
+          <h2>Help us keep learning and researching.</h2>
+          <p>Your support goes toward programs that bring people into research and help them learn by doing.</p>
+          <div class="actions">
+            <a class="btn" href="#top">Donate</a>
+            <a class="btn ghost" href="#top">Get involved</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SLCR -->
+  <main data-view="slcr" tabindex="-1" hidden>
+    <div class="pagehead"><h1>SLCR</h1><p class="intro">One of the two sub-groups of SYNAPSIS. SLCR is where curious minds dig into math and science, doing real research while building a deeper, more conceptual understanding of what they study.</p></div>
+    <section class="tight"><div class="cards three">
+      <div class="card"><span class="glyph" aria-hidden="true">&sum;</span><h2 class="card-title">Math: patterns and proof</h2><p>Algebra, geometry, calculus and beyond, understood from the ground up instead of memorized.</p></div>
+      <div class="card"><span class="glyph" aria-hidden="true">&part;</span><h2 class="card-title">Science: how the world works</h2><p>Physics, chemistry and biology explored through real questions and careful testing.</p></div>
+      <div class="card"><span class="glyph" aria-hidden="true">&infin;</span><h2 class="card-title">Research: curiosity, applied</h2><p>Take a question, test it, and build a real understanding of the answer.</p></div>
+    </div></section>
+    <section class="tight center"><h2>How a question becomes understanding</h2>
+      <ol class="steps">
+        <li class="step"><b>1</b><h3>Ask</h3><p>Start with a question worth asking.</p></li>
+        <li class="step"><b>2</b><h3>Explore</h3><p>Read, model, and look for patterns.</p></li>
+        <li class="step"><b>3</b><h3>Test</h3><p>Try ideas out and see what holds up.</p></li>
+        <li class="step"><b>4</b><h3>Understand</h3><p>Explain the why, not just the answer.</p></li>
+      </ol></section>
+    <section class="tight center"><div class="panel"><h2>Interested in SLCR?</h2><p class="flush">Details on how to take part are coming soon.</p></div></section>
+  </main>
+
+  <!-- Pathways -->
+  <main data-view="pathways" tabindex="-1" hidden>
+    <div class="pagehead"><h1>Pathways</h1><p class="intro">The other sub-group of SYNAPSIS. Pathways helps people understand topics on a deeper, more conceptual level, so learning sticks instead of fading.</p></div>
+    <section class="tight"><div class="parch">
+      <h2>Understanding is the point</h2>
+      <div class="rule"></div>
+      <p>Education is more than collecting facts. It is learning to ask good questions, connect ideas, and see how things really work. When people understand the reasons behind what they learn, knowledge stays with them long after the test is over.</p>
+      <p>Memorizing can get you through a quiz, but understanding lets you apply an idea somewhere new. That is the difference between knowing a fact and knowing a subject, and it is the difference we care about.</p>
+      <p>Pathways exists to make that kind of learning available to everyone: free of charge, built around big ideas first, and paced so that curiosity can lead the way.</p>
+    </div></section>
+    <section class="tight"><div class="parch qcard">
+      <blockquote>“Education is the most powerful weapon which you can use to change the world.”</blockquote>
+      <cite>Nelson Mandela</cite>
+    </div></section>
+    <section class="tight center"><div class="panel"><h2>Interested in Pathways?</h2><p class="flush">Details on how to take part are coming soon.</p></div></section>
+  </main>
+
+  <!-- Who We Are -->
+  <main data-view="who-we-are" tabindex="-1" hidden>
+    <div class="pagehead"><h1>Who We Are</h1><p class="intro">SYNAPSIS is a nonprofit run by a team of 12 volunteers and fiscally sponsored by HCB. We educate people while doing research.</p></div>
+    <section class="tight"><div class="who">
+      <div class="card"><h2 class="card-title">Understanding over memorizing</h2><p>We strive to enable people to understand concepts rather than simply memorizing the facts related to them.</p></div>
+      <div class="card"><h2 class="card-title">12 volunteers</h2><p>Everything we do is powered by a team of volunteers who believe learning should be free for all.</p></div>
+      <div class="card"><h2 class="card-title">Sponsored by HCB</h2><p>HCB is our fiscal sponsor and supports the financial and administrative side of our work.</p></div>
+    </div></section>
+
+    <section class="hcb" id="hcb">
+      <div class="hcb-bg"></div><div class="hcb-logos"></div>
+      <div class="wrap">
+        <div class="hcb-grid">
+          <div class="hcb-lead">
+            <a class="hcb-badge" href="https://hackclub.com/hcb" target="_blank" rel="noopener" aria-label="HCB (opens in a new tab)"><img src="assets/hcb-logo.svg" width="64" height="64" alt="HCB logo"></a>
+            <h2>Meet HCB, our fiscal sponsor</h2>
+            <p>HCB by Hack Club is an open-source fiscal sponsorship platform that gives hackathons, student clubs, robotics teams, open-source projects and other charitable groups what they need to operate as nonprofits in the United States, without incorporating their own 501(c)(3).</p>
+          </div>
+          <div class="hcb-facts">
+            <div class="hcb-fact"><h3>Fiscal sponsorship</h3><p>Instead of forming its own charity, a project operates under an existing 501(c)(3). That lets it accept donations, receive grants and hold funds without months of paperwork and filing fees.</p></div>
+            <div class="hcb-fact"><h3>The Hack Foundation</h3><p>HCB is run by The Hack Foundation, doing business as Hack Club, a 501(c)(3) public charity. It was set up in 2016 as the legal home of Hack Club, a nonprofit network of teenagers building the coding education they wish they had, and HCB has sponsored projects since 2018.</p></div>
+            <div class="hcb-fact"><h3>Tools for sponsored projects</h3><p>Sponsored projects get a restricted fund with automatic taxes and accounting, plus open-source software and a mobile app. HCB isn’t a bank itself; it’s backed by Column.</p></div>
+          </div>
+        </div>
+        <div class="panel hcb-501">
+          <h2>Their 501(c)(3), verified</h2>
+          <p>The Hack Foundation (d.b.a. Hack Club) is a 501(c)(3) nonprofit, EIN 81-2908499. Fiscally sponsored projects like SYNAPSIS operate under that status. Check it yourself:</p>
+          <div class="actions">
+            <a class="btn" href="https://projects.propublica.org/nonprofits/organizations/812908499" target="_blank" rel="noopener">ProPublica Nonprofit Explorer</a>
+            <a class="btn ghost" href="https://www.charitynavigator.org/ein/812908499" target="_blank" rel="noopener">Charity Navigator</a>
+            <a class="btn ghost" href="https://apps.irs.gov/app/eos/" target="_blank" rel="noopener">IRS Tax Exempt Search</a>
+          </div>
+          <div class="actions">
+            <a class="btn ghost" href="https://help.hcb.hackclub.com/en/articles/15409723-what-is-fiscal-sponsorship-and-how-is-it-different-from-starting-my-own-501-c-3" target="_blank" rel="noopener">How HCB’s 501(c)(3) works</a>
+            <a class="btn ghost" href="https://hackclub.com/fiscal-sponsorship/" target="_blank" rel="noopener">Learn more about HCB</a>
+          </div>
+        </div>
+        <p class="hcb-note">SYNAPSIS is fiscally sponsored by The Hack Foundation (d.b.a. Hack Club), a 501(c)(3) nonprofit (EIN: 81-2908499).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2026 SYNAPSIS. Fiscally sponsored by The Hack Foundation (d.b.a. Hack Club), a 501(c)(3) nonprofit (EIN: 81-2908499).</div>
+    <nav aria-label="Footer"><a href="#slcr">SLCR</a><a href="#pathways">Pathways</a><a href="#who-we-are">Who We Are</a><a href="#top">Contact</a></nav>
+  </footer>
+</div>
+
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+</body>
+</html>
