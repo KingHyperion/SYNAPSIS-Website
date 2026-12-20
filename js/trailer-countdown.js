@@ -2,7 +2,7 @@
   /* Launch moment: 12:00 PM Eastern Standard Time. Written with the explicit -05:00 offset so it
      is the same instant for every visitor; daylight time doesn't start until March 14, 2027.
      To change the launch, edit this line, the <time> tag, and the calendar links in index.html. */
-  var LAUNCH = new Date('2027-02-14T12:00:00-05:00').getTime();
+  var LAUNCH = new Date('2027-02-15T12:00:00-05:00').getTime();
   /* The wax pool starts rising from here. Only affects the background, not the countdown. */
   var WARM_START = new Date('2026-12-20T00:00:00-05:00').getTime();
 
