@@ -21,7 +21,7 @@
   function set(el, value, animate) {
     if (el.textContent === value) return;
     el.textContent = value;
-    if (animate && !reduced && el.animate) el.animate([{ transform: 'translateY(-14%)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 260, easing: 'ease-out' });
+    if (animate && !reduced && el.animate) el.animate([{ transform: 'translateY(-10%)', opacity: .25 }, { transform: 'none', opacity: 1 }], { duration: 260, easing: 'ease-out' });
   }
 
   function warm(now) {
