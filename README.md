@@ -1,19 +1,29 @@
-# SYNAPSIS website
+# SYNAPSIS trailer page
 
-Plain HTML, CSS and JS. No build step.
-
-**Open it:** double-click `index.html`, or upload the whole folder to GitHub Pages (or any static host).
+A one-page countdown to the public launch. Plain HTML, CSS and JS, no build step.
+Open `index.html` in a browser, or upload the folder to any static host.
 
 ```
-index.html          all four views (Home, SLCR, Pathways, Who We Are), switched by the URL hash
-css/styles.css      design brief and tokens at the top, then layout and components
-js/main.js          theme toggle, page routing, skip link
-js/animations.js    floating math and science words on the SLCR page
-assets/             logo, wax shapes cut from the lamp photo, HCB logo and pattern
+index.html          the page (includes the calendar links)
+css/styles.css      design brief, colours and fonts at the top
+js/countdown.js     the launch time, countdown and wax level
+js/main.js          theme toggle and calendar menu
+assets/             logo and the two wax shapes
 ```
 
-## Where to change things
-- **Colours:** the custom properties at the top of `css/styles.css`. Each page overrides the same set: `:root` (home), `body.pw` (Pathways), `body.slcr` (SLCR), `.hcb` (red section).
-- **Wax colour:** `--wax` in `:root`. The two wax shapes in `assets/` are green images; recolour them in an image editor.
-- **Fonts:** the Google Fonts `<link>` in `index.html` and the `--serif`, `--sans`, `--script`, `--book` variables.
-- **Placeholders to fill in:** the Donate, Get involved and Contact links (all point at `#top`), and the "details coming soon" boxes on SLCR and Pathways. The SLCR and Pathways descriptions are generic wording until you write the real ones.
+## Changing the launch moment
+Edit these together:
+1. First line of `js/countdown.js`: `new Date('2027-02-14T12:00:00-05:00')`. `-05:00` is Eastern Standard Time, correct for February. For a date between mid-March and early November use `-04:00`.
+2. The `<time>` tag, title and descriptions in `index.html`.
+3. The two "Add to calendar" links in `index.html`: Google's link uses `dates=20270214T170000Z/20270214T180000Z` and the .ics link has `DTSTART:20270214T170000Z` (both are UTC, so 12:00 PM EST = 17:00).
+
+## The rising wax
+The wax pool at the bottom rises as launch approaches. It starts rising from `WARM_START` in `js/countdown.js` (December 20, 2026) and is at full height on launch day.
+
+## Launch day
+At zero the countdown becomes "We're live." with a button that reloads the page. A visitor who was watching the clock is reloaded automatically once, after a random 8 to 30 seconds. That only helps if you have already swapped in the full site's files; until then the page just shows "We're live" again.
+Switching over: replace this folder's files with the full site's (`index.html`, `css/`, `js/`, `assets/`). Delete any leftover trailer files such as `js/countdown.js` so nothing stale is served.
+
+## Notes
+- The countdown reads each visitor's device clock. Someone with a wrong clock sees a wrong time; the "That's 9:00 AM PST where you are" line is computed from the same fixed launch instant, so it's always correct for their time zone.
+- Fonts load from Google Fonts. If they can't load, the page falls back to system serif, sans and cursive fonts.
