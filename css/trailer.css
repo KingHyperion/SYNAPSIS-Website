@@ -101,7 +101,7 @@ body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--
 
 /* ---------- Layout ---------- */
 .page { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
-header { position: relative; isolation: isolate; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; padding: 8px 0; }
+header { position: relative; z-index: 30; isolation: isolate; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; padding: 8px 0; }
 header::before { content: ""; position: absolute; inset: 0 auto 0 50%; width: 100vw; margin-left: -50vw; z-index: -1; background: var(--bg); border-bottom: 1px solid var(--line); }
 .logo { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; letter-spacing: .02em; font-size: 16px; }
 .logo img { display: block; height: 30px; width: auto; }
@@ -215,7 +215,7 @@ h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(30
 .g-path p { font-family: var(--serif); color: #4d3922; line-height: 1.7; }
 
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 20px; border-radius: 24px; overflow: hidden; }
-.fact { padding: 36px 24px; text-align: center; font-family: var(--serif); font-size: clamp(20px, 2.4vw, 28px); line-height: 1.25; }
+.fact { display: flex; align-items: center; justify-content: center; padding: 36px 24px; text-align: center; font-family: var(--serif); font-size: clamp(20px, 2.4vw, 28px); line-height: 1.25; }
 .fact + .fact { border-left: 1px solid var(--line); }
 
 footer { padding: 72px 0 40px; max-width: 62ch; font-size: 14px; color: var(--muted); text-shadow: 0 0 10px var(--bg), 0 0 4px var(--bg); }
